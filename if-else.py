@@ -1,3 +1,6 @@
+#add using if-else statement
+
+
 a = 50
 b = 30 
 
